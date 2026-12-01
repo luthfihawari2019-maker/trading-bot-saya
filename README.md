@@ -24,6 +24,18 @@ Proyek belajar otomatisasi trading dengan analisis teknikal sederhana. Program i
 
 ![Grafik hasil simulasi](grafik_hasil.png)
 
+## Uji out-of-sample (tiga saham)
+
+Aturan ditetapkan sebelum pengujian: parameter dipilih dari data latihan 2019–2022 berdasarkan return strategi, lalu diuji satu kali di 2023–2024 tanpa diubah lagi. Kandidat parameter: MA10/30, MA20/50, dan MA50/200.
+
+| Saham | Parameter | Return strategi | Return buy & hold | Max DD strategi | Max DD buy & hold | Transaksi |
+|---|---|---|---|---|---|---|
+| BBCA.JK | MA20/50 | 3,27% | 19,23% | -8,36% | -11,43% | 10 |
+| BMRI.JK | MA10/30 | 39,93% | 26,90% | -11,75% | -23,83% | 14 |
+| TLKM.JK | MA50/200 | -27,18% | -20,09% | -30,19% | -36,42% | 4 |
+
+**Kesimpulan:** strategi MA tidak menunjukkan keunggulan yang konsisten di tiga saham yang diuji. BMRI menang di return dan drawdown, BBCA hanya menurunkan drawdown, dan TLKM rugi di kedua pendekatan. Hasil ini hanya mencakup satu periode uji dan tiga saham, sehingga belum bisa digeneralisasi.
+
 ## Kesimpulan
 
 Dalam periode 2019 sampai 2024, strategi MA20/MA50 pada BBCA **kalah dari buy & hold**. Strategi ini memang mengurangi kerugian pada beberapa periode penurunan, tetapi tidak mampu menangkap sebagian besar kenaikan harga. Hasil backtest tidak menjamin hasil di masa depan.
