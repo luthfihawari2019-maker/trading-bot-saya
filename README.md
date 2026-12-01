@@ -52,11 +52,13 @@ Daftar saham: BBCA.JK, BMRI.JK, TLKM.JK. Daftar ini dipilih dari saham yang masi
 
 | Strategi | Return | Max DD |
 |---|---|---|
-| Momentum (1 saham/bulan) | [isi] | [isi] |
-| IHSG | [isi] | [isi] |
-| Rata-rata saham | [isi] | [isi] |
+| Momentum (1 saham/bulan) | 34,75% | -51,61% |
+| IHSG | 10,83% | -39,86% |
+| Rata-rata saham | 59,53% | -38,76% ||
 
-**Kesimpulan:** strategi momentum memberi return lebih tinggi di 2023–2024, tetapi drawdown-nya lebih dalam dibanding IHSG. [Tambahkan satu kalimat sesuai hasil 2019–2022.] Hasil ini hanya dari tiga saham dan dua periode, sehingga belum bisa digeneralisasi dan bukan rekomendasi untuk membeli saham tertentu.
+**Kesimpulan:** momentum memberi return lebih tinggi dari IHSG di kedua periode, tetapi di 2019–2022 ia kalah dari rata-rata saham dan drawdown-nya paling dalam (-51,61%), termasuk saat krisis 2020. Keunggulannya belum konsisten terhadap pasar saham secara luas. Hasil ini hanya dari tiga saham dan dua periode, sehingga belum bisa digeneralisasi dan bukan rekomendasi untuk membeli saham tertentu.
+
+Momentum memberi return lebih tinggi dari IHSG di kedua periode, tetapi di 2019–2022 kalah dari rata-rata saham dan drawdown-nya paling dalam (-51,61%), termasuk saat krisis 2020. Keunggulannya belum konsisten terhadap pasar saham secara luas
 
 **Kesimpulan:** strategi MA tidak menunjukkan keunggulan yang konsisten di tiga saham yang diuji. BMRI menang di return dan drawdown, BBCA hanya menurunkan drawdown, dan TLKM rugi di kedua pendekatan. Hasil ini hanya mencakup satu periode uji dan tiga saham, sehingga belum bisa digeneralisasi.
 
@@ -84,3 +86,20 @@ python backtest.py
 - `strategi.py`: aturan beli dan jual
 - `backtest.py`: simulasi dan pembuatan grafik
 - `data/`: cache data harga
+
+## Pembanding: buy & hold masing-masing saham
+
+Tabel ini membandingkan momentum dengan membeli satu saham lalu menahannya tanpa perubahan.
+
+| Periode | Strategi / Saham | Return | Max DD |
+|---|---|---|---|
+| 2023–2024 | Momentum | 15,95% | -20,62% |
+| 2023–2024 | Buy & hold BBCA | 19,23% | -11,43% |
+| 2023–2024 | Buy & hold BMRI | 26,90% | -23,83% |
+| 2023–2024 | Buy & hold TLKM | -20,09% | -36,42% |
+| 2019–2022 | Momentum | 34,75% | -51,61% |
+| 2019–2022 | Buy & hold BBCA | 76,13% | -35,56% |
+| 2019–2022 | Buy & hold BMRI | 58,12% | -52,05% |
+| 2019–2022 | Buy & hold TLKM | 19,29% | -41,39% |
+
+**Kesimpulan:** momentum tidak mengungguli saham terbaik di kedua periode, dan drawdown-nya tidak lebih kecil dari saham tersebut. Dibandingkan rata-rata buy & hold ketiga saham, momentum menang di 2023–2024 tetapi kalah di 2019–2022. Dengan tiga saham dan dua periode, hasil ini belum cukup untuk menyimpulkan bahwa strategi ini layak dipakai.

@@ -108,3 +108,16 @@ print(f"\nHasil uji {TAG}:")
 print(tabel.to_string(index=False))
 tabel.to_csv(f"hasil_seleksi_{TAG}.csv", index=False)
 print(f"\nTabel tersimpan di hasil_seleksi_{TAG}.csv")
+# 8. Buy & hold masing-masing saham (pembanding tambahan, tabel utama tidak berubah)
+bh = []
+for s in saham:
+    ret_total, dd = ringkas(ret_saham[s].loc[UJI[0]:UJI[1]])
+    bh.append({
+        "Saham": s,
+        "Return (%)": round(ret_total * 100, 2),
+        "Max DD (%)": round(dd * 100, 2),
+    })
+tabel_bh = pd.DataFrame(bh)
+print(f"\nBuy & hold masing-masing saham ({TAG}):")
+print(tabel_bh.to_string(index=False))
+tabel_bh.to_csv(f"buyhold_saham_{TAG}.csv", index=False)
