@@ -34,6 +34,30 @@ Aturan ditetapkan sebelum pengujian: parameter dipilih dari data latihan 2019–
 | BMRI.JK | MA10/30 | 39,93% | 26,90% | -11,75% | -23,83% | 14 |
 | TLKM.JK | MA50/200 | -27,18% | -20,09% | -30,19% | -36,42% | 4 |
 
+## Uji seleksi momentum (per bulan, satu saham)
+
+Setiap akhir bulan, program memilih satu saham dari daftar dengan return 6 bulan (126 hari perdagangan) tertinggi. Pilihan berlaku mulai hari perdagangan berikutnya. Biaya 0,15% dihitung pada setiap perpindahan. IHSG hanya sebagai pembanding.
+
+Daftar saham: BBCA.JK, BMRI.JK, TLKM.JK. Daftar ini dipilih dari saham yang masih ada hari ini, sehingga ada bias survivorship dan hasilnya cenderung lebih baik dari kenyataan.
+
+**Periode uji 2023–2024**
+
+| Strategi | Return | Max DD |
+|---|---|---|
+| Momentum (1 saham/bulan) | 15,95% | -20,62% |
+| IHSG | 3,35% | -11,74% |
+| Rata-rata saham | 9,36% | -18,17% |
+
+**Periode 2019–2022 (uji terpisah, aturan sama)**
+
+| Strategi | Return | Max DD |
+|---|---|---|
+| Momentum (1 saham/bulan) | [isi] | [isi] |
+| IHSG | [isi] | [isi] |
+| Rata-rata saham | [isi] | [isi] |
+
+**Kesimpulan:** strategi momentum memberi return lebih tinggi di 2023–2024, tetapi drawdown-nya lebih dalam dibanding IHSG. [Tambahkan satu kalimat sesuai hasil 2019–2022.] Hasil ini hanya dari tiga saham dan dua periode, sehingga belum bisa digeneralisasi dan bukan rekomendasi untuk membeli saham tertentu.
+
 **Kesimpulan:** strategi MA tidak menunjukkan keunggulan yang konsisten di tiga saham yang diuji. BMRI menang di return dan drawdown, BBCA hanya menurunkan drawdown, dan TLKM rugi di kedua pendekatan. Hasil ini hanya mencakup satu periode uji dan tiga saham, sehingga belum bisa digeneralisasi.
 
 ## Kesimpulan
