@@ -121,3 +121,5 @@ tabel_bh = pd.DataFrame(bh)
 print(f"\nBuy & hold masing-masing saham ({TAG}):")
 print(tabel_bh.to_string(index=False))
 tabel_bh.to_csv(f"buyhold_saham_{TAG}.csv", index=False)
+from notifikasi import kirim_pesan
+kirim_pesan("Hasil uji " + TAG + ":\n" + tabel.to_string(index=False))
